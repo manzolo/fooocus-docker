@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Superseded by [local-ai-core](https://github.com/manzolo/local-ai-core).**
+> local-ai-core makes images too (SDXL through ComfyUI), plus upscaling and background removal, behind one
+> API and a web UI. This repository stays here to be read, but new work happens there.
+
 # fooocus-docker
 
 [![CI](https://github.com/manzolo/fooocus-docker/actions/workflows/ci.yml/badge.svg)](https://github.com/manzolo/fooocus-docker/actions/workflows/ci.yml)
